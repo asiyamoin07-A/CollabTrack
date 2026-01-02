@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WeekTrack</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h1>WeekTrack</h1>
+  <span id="headerInfo"></span>
+</header>
+
+<div class="container">
+
+  <!-- LOGIN -->
+  <div class="card" id="loginBox">
+    <h2>Login</h2>
+    <input id="username" placeholder="Your name">
+
+    <input id="teamInput" placeholder="Team name">
+    <input id="projectInput" placeholder="Project name">
+
+    <select id="roleSelect">
+      <option value="member">Team Member</option>
+      <option value="leader">Team Leader</option>
+    </select>
+
+    <button onclick="login()">Login</button>
+  </div>
+
+  <!-- LEADER DASHBOARD -->
+  <div id="leaderDashboard" class="hidden">
+    <h2>Team Members</h2>
+
+    <input id="memberName" placeholder="Add member name">
+    <button onclick="addMember()">Add Member</button>
+
+    <ul id="memberList"></ul>
+
+    <div id="memberDetails"></div>
+    <canvas id="chart" width="300" height="300"></canvas>
+  </div>
+
+  <!-- MEMBER DASHBOARD -->
+  <div id="memberDashboard" class="hidden">
+    <h2>Weekly Report</h2>
+
+    <select id="weekSelect">
+      <option value="1">Week 1</option>
+      <option value="2">Week 2</option>
+      <option value="3">Week 3</option>
+      <option value="4">Week 4</option>
+    </select>
+
+    <textarea id="report" placeholder="Describe your work"></textarea>
+    <button onclick="submitReport()">Submit Report</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
